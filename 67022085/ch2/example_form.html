@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="ul.html">
+        <label for="username">username*:</label><br>
+        <input type="text" name="username" id="username" required><br>
+        
+        <label for="password">password*:</label><br>
+        <input type="password" name="password" id="password" required><br>
+        
+        <label for="studentid">studentid:</label><br>
+        <input type="number" name="studentid" min="10000" max="99999" id="studentid"><br>
+        
+        <label for="gender">sex:</label><br>
+        <input type="radio" name="gender" id="gender" value="0"> ชาย (default setting)<br>
+        <input type="radio" name="gender" id="gender" value="1"> หญิง (default setting)<br>
+        <input type="radio" name="gender" id="gender" value="2"> LGBTQ+ABCDEFGHUJKLMNOPQRSTUVWXYZ<br>
+        
+        <label for="sport">Favorite sport:</label><br>
+        <input type="checkbox" name="sport" id="sport" value="0"> บอล <br>
+        <input type="checkbox" name="sport" id="sport" value="1"> แบต <br>
+        <input type="checkbox" name="sport" id="sport" value="2"> ปิงปอง <br>
+        <input type="checkbox" name="sport" id="sport" value="3"> กีฬาในร่ม <br>
+        
+        <label for="province">เจ้าเป็นคนบ้านใด๋:</label><br>
+        <select name="province" id="province">
+            <option>เลือกมาซักที่ดิ๊</option>
+            <option value="0">ภาคกลาง</option>
+            <option value="1">ภาคเหนือ</option>
+            <option value="2">ภาคอีสาน</option>
+            <option value="3">ภาคใต้</option>
+        </select>
+
+
+        <br><button type="submit">Go</button>
+    </form>
+</body>
+</html>
